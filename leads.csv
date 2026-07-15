@@ -1,0 +1,8 @@
+name,age,location,education,interest_area,employment_status,first_gen_learner,digital_access,language_preference,contact,status
+Priya Singh,22,Urban Delhi,Graduate,Marketing,Employed,No,High,English,priya@example.com,New
+Amit Yadav,19,Rural UP,10th Pass,Web Development,Unemployed,Yes,Low,Regional,amit@example.com,New
+Sneha Patil,24,Semi-Urban Maharashtra,Graduate,Data Analytics,Final-year Student,Yes,Medium,Regional,sneha@example.com,New
+Karan Verma,26,Urban Mumbai,Post Graduate,Finance,Employed,No,High,English,karan@example.com,New
+Meena Kumari,21,Rural Jharkhand,12th Pass,Digital Marketing,Student,Yes,Low,Regional,meena@example.com,New
+Arjun Nair,23,Semi-Urban Kerala,Graduate,Web Development,Unemployed,No,Medium,Regional,arjun@example.com,New
+Divya Reddy,25,Urban Hyderabad,Post Graduate,Finance,Employed,No,High,English,divya@example.com,New
